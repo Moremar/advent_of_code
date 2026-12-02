@@ -23,5 +23,5 @@ def solve2(ids):
 
 
 if __name__ == '__main__':
-    parsed = parse(Path(__file__).parent / 'data.txt')
+    parsed = parse(Path(__file__).parent / 'input' / 'data.txt')
     print('Day 1:', solve1(parsed), solve2(parsed))

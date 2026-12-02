@@ -27,5 +27,5 @@ def solve2(parsed):
 
 
 if __name__ == '__main__':
-    parsed = parse(Path(__file__).parent / 'sample.txt')
+    parsed = parse(Path(__file__).parent / 'input' / 'sample.txt')
     print('Day X:', solve1(parsed), solve2(parsed))
