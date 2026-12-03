@@ -11,7 +11,7 @@ python3 -m venv .venv
 pip3 install -r requirements.txt
 
 # run the solution for a single day
-python day01/script.py
+python day01/day01.py
 
 # run unit tests
 pytest                                 # all tests
